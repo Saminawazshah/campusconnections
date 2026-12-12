@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://campusconnections.co.uk/sitemap.xml
