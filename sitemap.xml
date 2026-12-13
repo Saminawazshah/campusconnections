@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://campusconnections.co.uk/about</loc></url>
   <url><loc>https://campusconnections.co.uk/ai-assistant</loc></url>
-  <url><loc>https://campusconnections.co.uk/branches</loc></url>
+  <url><loc>https://campusconnections.co.uk/study-levels</loc></url>
   <url><loc>https://campusconnections.co.uk/complaint</loc></url>
   <url><loc>https://campusconnections.co.uk/contact</loc></url>
   <url><loc>https://campusconnections.co.uk/country-australia</loc></url>
@@ -16,7 +16,6 @@
   <url><loc>https://campusconnections.co.uk/country-us</loc></url>
   <url><loc>https://campusconnections.co.uk/course-finder</loc></url>
   <url><loc>https://campusconnections.co.uk/destinations</loc></url>
-  <url><loc>https://campusconnections.co.uk/events</loc></url>
   <url><loc>https://campusconnections.co.uk/executive-team</loc></url>
   <url><loc>https://campusconnections.co.uk/faqs</loc></url>
   <url><loc>https://campusconnections.co.uk/</loc></url>
@@ -33,4 +32,10 @@
   <url><loc>https://campusconnections.co.uk/sitemap</loc></url>
   <url><loc>https://campusconnections.co.uk/testimonials</loc></url>
   <url><loc>https://campusconnections.co.uk/vision-mission</loc></url>
+  <url><loc>https://campusconnections.co.uk/level-foundation-pathway</loc></url>
+  <url><loc>https://campusconnections.co.uk/level-undergraduate-degree</loc></url>
+  <url><loc>https://campusconnections.co.uk/level-postgraduate-degree</loc></url>
+  <url><loc>https://campusconnections.co.uk/level-english-language-courses</loc></url>
+  <url><loc>https://campusconnections.co.uk/level-top-up</loc></url>
+  <url><loc>https://campusconnections.co.uk/level-degree-courses</loc></url>
 </urlset>

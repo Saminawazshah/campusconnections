@@ -202,3 +202,31 @@ if($("cform")) $("cform").addEventListener("submit",async e=>{
   }
   button.disabled=false;
 });
+
+/* ---------- Find Scholarship side tab ---------- */
+(()=>{
+  const list=(label,name,items)=>`<label>${label}<select class="form-select" name="${name}"><option value="">Select ${label.toLowerCase()}</option>${items.map(i=>`<option>${i}</option>`).join("")}</select></label>`;
+  document.body.insertAdjacentHTML("beforeend",`<button id="sch-tab" type="button"><i class="bi bi-mortarboard-fill"></i> Find Scholarship</button>
+  <aside id="sch-panel" aria-label="Find your scholarship" hidden><div class="d-flex justify-content-between align-items-center"><h3 class="m-0">Find Your Scholarship</h3><button type="button" class="btn-close" aria-label="Close"></button></div>
+  <form>${list("Country","Country",["Australia","Canada","China","Europe","Malaysia","New Zealand","UAE","UK","USA"])}
+  ${list("Program","Program",["Foundation","Bachelors","Masters","PhD"])}
+  ${list("Field of study","Field",["Engineering","Medical","Business","Computer Science/IT"])}
+  ${list("Academic criteria type","Criteria",["CGPA","Percentage","A Levels grades"])}
+  <label>Your score<input class="form-control" name="Score"></label>
+  <label>Email address<input class="form-control" name="Email" type="email"></label>
+  <label>Phone number<input class="form-control" name="Phone" type="tel"></label>
+  <p class="text-danger small mt-2 mb-0" role="alert"></p>
+  <button class="btn btn-danger w-100 mt-2" type="submit">Search Scholarships</button></form></aside>`);
+  const panel=document.getElementById("sch-panel"),form=panel.querySelector("form");
+  document.getElementById("sch-tab").onclick=()=>panel.hidden=false;
+  panel.querySelector(".btn-close").onclick=()=>panel.hidden=true;
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")panel.hidden=true});
+  form.onsubmit=e=>{
+    e.preventDefault();
+    const data=new FormData(form),note=form.querySelector("[role=alert]");
+    if(!data.get("Email")&&!data.get("Phone")){note.textContent="Please give a phone number or an email address.";return}
+    note.textContent="";
+    const lines=[...data].filter(([,v])=>v).map(([k,v])=>k+": "+v);
+    window.open("https://wa.me/923218401150?text="+encodeURIComponent("Scholarship enquiry\n"+lines.join("\n")),"_blank","noopener");
+  };
+})();
